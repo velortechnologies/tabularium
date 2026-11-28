@@ -41,6 +41,9 @@ def open_preview(driver, base, name, content, mime=None):
 @pytest.mark.parametrize("name,language,content", [
     ("config.json", "json", '{"large": 9007199254740993, "html": "<img src=x onerror=alert(1)>"}\n'),
     ("run.sh", "bash", '#!/bin/sh\n# not a heading\necho "<img src=x onerror=alert(1)>"\n'),
+    ("config.toml", "toml", '# keep comment\n[[pull.map]]\noffset = 1\noid = "unit/modbus/relay1"\nhtml = "<img src=x onerror=alert(1)>"\n'),
+    ("config.yaml", "yaml", '# keep comment\nitems:\n  - name: relay1\n    enabled: true\n    html: "<img src=x onerror=alert(1)>"\n'),
+    ("CONFIG.YML", "yaml", 'defaults: &defaults\n  enabled: true\nitem:\n  <<: *defaults\n'),
 ])
 def test_code_preview_preserves_source_and_raw_toggle(selenium_driver, tabularium_base_url, name, language, content):
     d = selenium_driver
@@ -66,6 +69,11 @@ def test_code_preview_preserves_source_and_raw_toggle(selenium_driver, tabulariu
     ("payload.txt", None, "text"),
     ("payload.list", None, "text"),
     ("payload.md", "text/plain", "text"),
+    ("payload.md", "Application/TOML; charset=utf-8", "toml"),
+    ("payload.md", "application/yaml", "yaml"),
+    ("payload.md", "application/vnd.example+yaml", "yaml"),
+    ("payload.toml", "text/plain", "text"),
+    ("payload.yaml", "text/markdown", "markdown"),
 ])
 def test_preview_mime_precedence_and_markdown_default(selenium_driver, tabularium_base_url, name, mime, expected):
     d = selenium_driver
