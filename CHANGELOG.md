@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-27
+
+- Preview TOML and YAML documents in the web interface.
+- Switch the UI to silver accents and the canonical Velor 12-tooth gear.
+- Update Vite to 8.3.7 for GHSA-p4f5-76q4-ffq7.
+
 ## 0.2.0 - 2026-11-18
 
 ### Changed
