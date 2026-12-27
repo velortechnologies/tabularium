@@ -25,10 +25,10 @@ export function AppShell() {
           <span className={styles.brandRow}>
             <img
               className={styles.brandLogo}
-              src="/tb.png"
+              src="/tb.png?v=12"
               alt=""
-              width={20}
-              height={20}
+              width={24}
+              height={24}
             />
             <span className={styles.brand}>Tabularium</span>
           </span>

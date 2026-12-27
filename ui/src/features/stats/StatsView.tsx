@@ -129,7 +129,7 @@ function formatMegabytes(bytes: number): string {
 }
 
 const CHART_COLORS = [
-  "#c9a227",
+  "#c4cfde",
   "#4a6fa5",
   "#6b8f71",
   "#8b5a6b",

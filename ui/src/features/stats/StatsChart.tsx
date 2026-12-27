@@ -20,9 +20,9 @@ export default function StatsChart({ data }: StatsChartProps) {
       data={data}
       options={{
         plugins: {
-          legend: { labels: { color: "#e8e4dc" } },
+          legend: { labels: { color: "#e6ebf2" } },
           datalabels: {
-            color: "#e8e4dc",
+            color: "#e6ebf2",
             textAlign: "center",
             font: { size: 11, weight: 500 },
             formatter: (value, ctx) => {
