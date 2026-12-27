@@ -2,30 +2,30 @@ class Tabularium < Formula
   desc "AI-oriented markdown document store with CLI and HTTP server"
   homepage "https://github.com/velortechnologies/tabularium"
   license "Apache-2.0"
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
-    url "https://github.com/velortechnologies/tabularium/releases/download/v0.2.1/tb-v0.2.1-aarch64-apple-darwin.tar.gz"
-    sha256 "df74e58db027b94a5e95f9482cb4fcf29fabbb1a45224e5e007189f26112f694"
+    url "https://github.com/velortechnologies/tabularium/releases/download/v0.3.0/tb-v0.3.0-aarch64-apple-darwin.tar.gz"
+    sha256 "04962f2ccb68faf3695c3eed200d5cb01fb650fa360b73b773f87380d21f06e8"
 
     resource "tabularium-server-bin" do
-      url "https://github.com/velortechnologies/tabularium/releases/download/v0.2.1/tabularium-server-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d8916f2e7deb8acff36ce74a3d569909580cd94712d4b9029060279e5aa129f3"
+      url "https://github.com/velortechnologies/tabularium/releases/download/v0.3.0/tabularium-server-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5e579fb7151f5478f7b107d49130d9b89288d650525c0b13b10f73dfed561801"
     end
   end
 
   on_linux do
-    url "https://github.com/velortechnologies/tabularium/releases/download/v0.2.1/tb-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "a1b63675ee19a33e46c0dc839f2e32294a277fe1a9e03cee86662034771d59da"
+    url "https://github.com/velortechnologies/tabularium/releases/download/v0.3.0/tb-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "df9d1da487fb84ec4fc98e0b37b70f3d79a3def4e83d1d890ddcaef51c28dc69"
 
     resource "tabularium-server-bin" do
-      url "https://github.com/velortechnologies/tabularium/releases/download/v0.2.1/tabularium-server-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "07f8dd3bce866e859dc23a3d0809b80de7a22559244148bd7811137783d8d5f7"
+      url "https://github.com/velortechnologies/tabularium/releases/download/v0.3.0/tabularium-server-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a6e442bf1f278a9ab5a2602fea1d32e46b62ac536b09fb444b67c82bba9ec500"
     end
   end
 
   resource "default-config" do
-    url "https://raw.githubusercontent.com/velortechnologies/tabularium/v0.2.1/config.toml.example"
+    url "https://raw.githubusercontent.com/velortechnologies/tabularium/v0.3.0/config.toml.example"
     sha256 "80f9a69158962b7423015fd956f2036dcb82de36ac4f3272f6c11063488631a4"
   end
 
